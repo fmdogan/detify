@@ -1,0 +1,113 @@
+{
+  "common": {
+    "app_name": "Mobile Dietitian",
+    "save": "Save",
+    "cancel": "Cancel",
+    "continue": "Continue",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success!",
+    "kg": "kg",
+    "cm": "cm",
+    "years": "years",
+    "calories": "calories",
+    "minutes": "minutes"
+  },
+  "tabs": {
+    "home": "Home",
+    "meals": "Meals",
+    "exercises": "Exercises",
+    "fasting": "Fasting",
+    "profile": "Profile"
+  },
+  "profile": {
+    "title": "My Profile",
+    "weight": "Weight",
+    "height": "Height",
+    "age": "Age",
+    "target_weight": "Target Weight",
+    "language": "Language",
+    "create_profile": "Create Profile",
+    "update_profile": "Update Profile",
+    "bmi": "Body Mass Index",
+    "daily_water": "Daily Water Goal"
+  },
+  "meals": {
+    "title": "Meal Plan",
+    "day": "Day",
+    "breakfast": "Breakfast",
+    "lunch": "Lunch",
+    "dinner": "Dinner",
+    "snack": "Snack",
+    "ingredients": "Ingredients",
+    "watch_recipe": "Watch Recipe Video",
+    "week_plan": "7-Day Plan"
+  },
+  "exercises": {
+    "title": "Exercise Program",
+    "categories": "Categories",
+    "cardio": "Cardio",
+    "strength": "Strength",
+    "flexibility": "Flexibility",
+    "hiit": "HIIT",
+    "duration": "Duration",
+    "calories_burned": "Calories Burned",
+    "watch_video": "Watch Exercise Video"
+  },
+  "fasting": {
+    "title": "Intermittent Fasting",
+    "start_fasting": "Start Fasting",
+    "stop_fasting": "Stop Fasting",
+    "elapsed_time": "Elapsed Time",
+    "fat_burning": "Fat Burning Started!",
+    "hours": "hours",
+    "congratulations": "Congratulations!",
+    "fat_burning_message": "3 hours passed, your body started burning fat!",
+    "no_active_session": "No active fasting session",
+    "water_tracker": "Water Tracker"
+  },
+  "water": {
+    "title": "Water Intake Tracking",
+    "drink_water": "Drink Water",
+    "glasses_today": "Glasses Today",
+    "daily_goal": "Daily Goal",
+    "ml": "ml",
+    "reminder": "Time to drink water! 💧",
+    "reminder_body": "Remember to drink water regularly for your health."
+  },
+  "meal_analysis": {
+    "title": "AI Meal Analysis",
+    "take_photo": "Take Photo",
+    "choose_photo": "Choose from Gallery",
+    "analyzing": "Analyzing...",
+    "diet_score": "Diet Score",
+    "suggestions": "Suggestions",
+    "exercise_needed": "Exercise Needed",
+    "history": "Analysis History"
+  },
+  "motivation": {
+    "title": "Motivation Gallery",
+    "body_goals": "Body Goals",
+    "inspire_yourself": "Inspire Yourself"
+  },
+  "subscription": {
+    "title": "Subscription",
+    "active": "Active",
+    "price": "Price",
+    "next_billing": "Next Billing",
+    "features": "Features",
+    "manage": "Manage Subscription"
+  },
+  "home": {
+    "welcome": "Welcome",
+    "daily_summary": "Daily Summary",
+    "water_progress": "Water Progress",
+    "todays_meals": "Today's Meals",
+    "quick_actions": "Quick Actions",
+    "analyze_meal": "Analyze Meal",
+    "start_workout": "Start Workout",
+    "view_motivation": "Motivation"
+  }
+}

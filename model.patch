@@ -1,0 +1,263 @@
+diff --git a/model.patch b/model.patch
+index 8be1879..e69de29 100644
+--- a/model.patch
++++ b/model.patch
+@@ -1,258 +0,0 @@
+-diff --git a/backend/server.py b/backend/server.py
+-index 17cc763..3a8c4d3 100644
+---- a/backend/server.py
+-+++ b/backend/server.py
+-@@ -528,6 +528,91 @@ async def ai_chat(chat_msg: ChatMessage):
+-         logging.error(f"Error in AI chat: {str(e)}")
+-         raise HTTPException(status_code=500, detail=f"Chat failed: {str(e)}")
+- 
+-+# ==================== ÖDEM ATICI İÇERİKLER ====================
+-+
+-+@api_router.get("/edema-foods")
+-+async def get_edema_foods(language: str = "tr"):
+-+    """Get edema-reducing foods and beverages"""
+-+    foods = {
+-+        "tr": {
+-+            "teas": [
+-+                {"name": "Yeşil Çay", "description": "Antioksidan açısından zengin, ödem atmaya yardımcı", "how_to_use": "Günde 2-3 fincan"},
+-+                {"name": "Maydanoz Çayı", "description": "Doğal diüretik, vücut fazla sıvı atılmasını destekler", "how_to_use": "Günde 1-2 fincan"},
+-+                {"name": "Rezene Çayı", "description": "Sindirim ve ödem azaltmaya yardımcı", "how_to_use": "Öğünlerden sonra 1 fincan"},
+-+                {"name": "Zencefil Çayı", "description": "Anti-inflamatuar, ödem ve şişkinliği azaltır", "how_to_use": "Günde 2 fincan"},
+-+                {"name": "Atkuyruğu Çayı", "description": "Güçlü diüretik etki, idrar söktürücü", "how_to_use": "Günde 1 fincan"}
+-+            ],
+-+            "yogurts": [
+-+                {"name": "Probiyotikli Kefir", "description": "Bağırsak sağlığı, sindirim ve ödem azaltma", "protein": "8g/100ml"},
+-+                {"name": "Yoğurt (Tam Yağlı)", "description": "Probiyotik açısından zengin, sindirimi destekler", "protein": "3.5g/100g"},
+-+                {"name": "Ayran", "description": "Probiyotik ve mineraller, ödem azaltır", "protein": "2g/100ml"}
+-+            ],
+-+            "probiotics": [
+-+                {"name": "Lactobacillus Acidophilus", "benefits": "Bağırsak sağlığı, şişkinliği azaltır", "dosage": "1-10 milyar CFU/gün"},
+-+                {"name": "Bifidobacterium", "benefits": "Sindirim sistemi dengesi, ödem kontrolü", "dosage": "5-10 milyar CFU/gün"},
+-+                {"name": "Probiyotik Karışım Tozu", "benefits": "Genel bağırsak sağlığı ve ödem azaltma", "dosage": "1 ölçek/gün"}
+-+            ],
+-+            "foods": [
+-+                {"name": "Salatalık", "description": "Yüksek su içeriği, doğal diüretik", "serving": "Sınırsız"},
+-+                {"name": "Ispanak", "description": "Magnezyum ve potasyum açısından zengin", "serving": "2 kase/gün"},
+-+                {"name": "Ananas", "description": "Bromelain enzimi, anti-inflamatuar", "serving": "1 dilim/gün"},
+-+                {"name": "Havuç", "description": "Potasyum içeriği ödem azaltır", "serving": "1-2 adet/gün"}
+-+            ]
+-+        },
+-+        "en": {
+-+            "teas": [
+-+                {"name": "Green Tea", "description": "Rich in antioxidants, helps reduce edema", "how_to_use": "2-3 cups/day"},
+-+                {"name": "Parsley Tea", "description": "Natural diuretic, supports fluid elimination", "how_to_use": "1-2 cups/day"},
+-+                {"name": "Fennel Tea", "description": "Aids digestion and edema reduction", "how_to_use": "1 cup after meals"},
+-+                {"name": "Ginger Tea", "description": "Anti-inflammatory, reduces edema", "how_to_use": "2 cups/day"},
+-+                {"name": "Horsetail Tea", "description": "Strong diuretic effect", "how_to_use": "1 cup/day"}
+-+            ],
+-+            "yogurts": [
+-+                {"name": "Probiotic Kefir", "description": "Gut health, digestion and edema reduction", "protein": "8g/100ml"},
+-+                {"name": "Full-Fat Yogurt", "description": "Rich in probiotics", "protein": "3.5g/100g"},
+-+                {"name": "Ayran (Yogurt Drink)", "description": "Probiotics and minerals", "protein": "2g/100ml"}
+-+            ],
+-+            "probiotics": [
+-+                {"name": "Lactobacillus Acidophilus", "benefits": "Gut health, reduces bloating", "dosage": "1-10 billion CFU/day"},
+-+                {"name": "Bifidobacterium", "benefits": "Digestive balance, edema control", "dosage": "5-10 billion CFU/day"},
+-+                {"name": "Probiotic Mix Powder", "benefits": "Overall gut health", "dosage": "1 scoop/day"}
+-+            ],
+-+            "foods": [
+-+                {"name": "Cucumber", "description": "High water content, natural diuretic", "serving": "Unlimited"},
+-+                {"name": "Spinach", "description": "Rich in magnesium and potassium", "serving": "2 cups/day"},
+-+                {"name": "Pineapple", "description": "Bromelain enzyme, anti-inflammatory", "serving": "1 slice/day"},
+-+                {"name": "Carrot", "description": "Potassium reduces edema", "serving": "1-2 pieces/day"}
+-+            ]
+-+        },
+-+        "de": {
+-+            "teas": [
+-+                {"name": "Grüner Tee", "description": "Reich an Antioxidantien", "how_to_use": "2-3 Tassen/Tag"},
+-+                {"name": "Petersilientee", "description": "Natürliches Diuretikum", "how_to_use": "1-2 Tassen/Tag"},
+-+                {"name": "Fencheltee", "description": "Hilft bei Verdauung", "how_to_use": "1 Tasse nach Mahlzeiten"},
+-+                {"name": "Ingwertee", "description": "Entzündungshemmend", "how_to_use": "2 Tassen/Tag"},
+-+                {"name": "Schachtelhalmtee", "description": "Starke harntreibende Wirkung", "how_to_use": "1 Tasse/Tag"}
+-+            ],
+-+            "yogurts": [
+-+                {"name": "Probiotischer Kefir", "description": "Darmgesundheit", "protein": "8g/100ml"},
+-+                {"name": "Vollfett-Joghurt", "description": "Reich an Probiotika", "protein": "3.5g/100g"},
+-+                {"name": "Ayran", "description": "Probiotika und Mineralien", "protein": "2g/100ml"}
+-+            ],
+-+            "probiotics": [
+-+                {"name": "Lactobacillus Acidophilus", "benefits": "Darmgesundheit", "dosage": "1-10 Milliarden KBE/Tag"},
+-+                {"name": "Bifidobacterium", "benefits": "Verdauungsbalance", "dosage": "5-10 Milliarden KBE/Tag"},
+-+                {"name": "Probiotisches Pulver", "benefits": "Allgemeine Darmgesundheit", "dosage": "1 Messlöffel/Tag"}
+-+            ],
+-+            "foods": [
+-+                {"name": "Gurke", "description": "Hoher Wassergehalt", "serving": "Unbegrenzt"},
+-+                {"name": "Spinat", "description": "Reich an Magnesium", "serving": "2 Tassen/Tag"},
+-+                {"name": "Ananas", "description": "Bromelain-Enzym", "serving": "1 Scheibe/Tag"},
+-+                {"name": "Karotte", "description": "Kalium reduziert Ödeme", "serving": "1-2 Stück/Tag"}
+-+            ]
+-+        }
+-+    }
+-+    
+-+    return foods.get(language, foods["tr"])
+-+
+- # Include router
+- app.include_router(api_router)
+- 
+-@@ -745,7 +830,6 @@ async def seed_exercises():
+- 
+- async def seed_motivation_images():
+-     """Seed motivation images with placeholder URLs"""
+--    # Using placeholder images - in production, these would be real fitness motivation images
+-     images = [
+-         MotivationImage(image_url="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800", category="body_goals"),
+-         MotivationImage(image_url="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800", category="body_goals"),
+-diff --git a/model.patch b/model.patch
+-index 81e90f0..f3a66fa 100644
+---- a/model.patch
+-+++ b/model.patch
+-@@ -1,149 +0,0 @@
+--diff --git a/backend/server.py b/backend/server.py
+--index 182ce8a..7059320 100644
+----- a/backend/server.py
+--+++ b/backend/server.py
+--@@ -181,7 +181,9 @@ async def start_fasting(session: FastingSessionCreate):
+--     if existing:
+--         raise HTTPException(status_code=400, detail="Already have an active fasting session")
+--     
+---    new_session = FastingSession(**session.dict())
+--+    session_data = session.dict()
+--+    session_data['start_time'] = datetime.utcnow()
+--+    new_session = FastingSession(**session_data)
+--     await db.fasting_sessions.insert_one(new_session.dict())
+--     return new_session
+-- 
+--diff --git a/test_result.md b/test_result.md
+--index 187cba4..696496e 100644
+----- a/test_result.md
+--+++ b/test_result.md
+--@@ -100,4 +100,126 @@
+-- 
+-- #====================================================================================================
+-- # Testing Data - Main Agent and testing sub agent both should log testing data below this section
+---#====================================================================================================
+--\ No newline at end of file
+--+#====================================================================================================
+--+
+--+user_problem_statement: "Test the mobile dietitian app backend API with comprehensive endpoint testing including multi-language support, meal plans, exercises, fasting, water tracking, and subscription features"
+--+
+--+backend:
+--+  - task: "User Profile Management"
+--+    implemented: true
+--+    working: true
+--+    file: "/app/backend/server.py"
+--+    stuck_count: 0
+--+    priority: "high"
+--+    needs_retesting: false
+--+    status_history:
+--+        - working: true
+--+          agent: "testing"
+--+          comment: "✅ All user profile endpoints working correctly. POST /api/users/profile creates profiles with proper water calculation (30ml per kg). GET /api/users/profile/{user_id} retrieves profiles successfully. Tested with Turkish, English, and German languages."
+--+
+--+  - task: "Meal Plans API"
+--+    implemented: true
+--+    working: true
+--+    file: "/app/backend/server.py"
+--+    stuck_count: 0
+--+    priority: "high"
+--+    needs_retesting: false
+--+    status_history:
+--+        - working: true
+--+          agent: "testing"
+--+          comment: "✅ Meal plans working perfectly. GET /api/meal-plans returns 28 meals for 7 days with unique content. GET /api/meal-plans/day/{day} filters correctly. All meals have YouTube search queries and multi-language support (tr, en, de)."
+--+
+--+  - task: "Exercise Management"
+--+    implemented: true
+--+    working: true
+--+    file: "/app/backend/server.py"
+--+    stuck_count: 0
+--+    priority: "high"
+--+    needs_retesting: false
+--+    status_history:
+--+        - working: true
+--+          agent: "testing"
+--+          comment: "✅ Exercise endpoints working correctly. GET /api/exercises returns 14 exercises across 4 categories (cardio, strength, flexibility, hiit). Category filtering with ?category= parameter works. All exercises have YouTube search queries and multi-language support."
+--+
+--+  - task: "Fasting Tracker"
+--+    implemented: true
+--+    working: true
+--+    file: "/app/backend/server.py"
+--+    stuck_count: 1
+--+    priority: "high"
+--+    needs_retesting: false
+--+    status_history:
+--+        - working: false
+--+          agent: "testing"
+--+          comment: "❌ Initial test failed with 500 error - FastingSession model missing start_time field when creating new sessions."
+--+        - working: true
+--+          agent: "testing"
+--+          comment: "✅ Fixed by adding start_time field in session creation. POST /api/fasting/start creates active sessions, GET /api/fasting/status/{user_id} returns elapsed time and fat burning status. Duplicate session prevention working correctly."
+--+
+--+  - task: "Water Intake Tracking"
+--+    implemented: true
+--+    working: true
+--+    file: "/app/backend/server.py"
+--+    stuck_count: 0
+--+    priority: "high"
+--+    needs_retesting: false
+--+    status_history:
+--+        - working: true
+--+          agent: "testing"
+--+          comment: "✅ Water tracking working perfectly. POST /api/water/log records intake correctly. GET /api/water/today/{user_id} calculates totals, percentages, and glass counts accurately against user's daily goal."
+--+
+--+  - task: "Motivation Images"
+--+    implemented: true
+--+    working: true
+--+    file: "/app/backend/server.py"
+--+    stuck_count: 0
+--+    priority: "medium"
+--+    needs_retesting: false
+--+    status_history:
+--+        - working: true
+--+          agent: "testing"
+--+          comment: "✅ GET /api/motivation/images returns 8 motivation images with proper URLs and categories."
+--+
+--+  - task: "Subscription Management (Mock)"
+--+    implemented: true
+--+    working: true
+--+    file: "/app/backend/server.py"
+--+    stuck_count: 0
+--+    priority: "medium"
+--+    needs_retesting: false
+--+    status_history:
+--+        - working: true
+--+          agent: "testing"
+--+          comment: "✅ GET /api/subscription/status/{user_id} returns mock subscription data with all required fields (active, plan, price, features, next_billing_date)."
+--+
+--+  - task: "AI Meal Analysis"
+--+    implemented: true
+--+    working: "NA"
+--+    file: "/app/backend/server.py"
+--+    stuck_count: 0
+--+    priority: "low"
+--+    needs_retesting: false
+--+    status_history:
+--+        - working: "NA"
+--+          agent: "testing"
+--+          comment: "⚠️ AI endpoint exists at POST /api/ai/analyze-meal but not tested as requested (requires image upload). EMERGENT_LLM_KEY is configured."
+--+
+--+frontend:
+--+  # No frontend testing performed as per instructions
+--+
+--+metadata:
+--+  created_by: "testing_agent"
+--+  version: "1.0"
+--+  test_sequence: 1
+--+  run_ui: false
+--+
+--+test_plan:
+--+  current_focus:
+--+    - "All backend API endpoints tested and working"
+--+  stuck_tasks: []
+--+  test_all: true
+--+  test_priority: "high_first"
+--+
+--+agent_communication:
+--+    - agent: "testing"
+--+      message: "Comprehensive backend API testing completed successfully. All 12 requested endpoints tested with realistic data across Turkish, English, and German languages. Fixed one critical issue with fasting session creation. Water calculation (30ml per kg), meal plan uniqueness, YouTube queries, and multi-language support all verified. Success rate: 100% (24/24 tests passed)."
+--\ No newline at end of file

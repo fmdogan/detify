@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "Mobil Diyetisyen",
+    "slug": "mobil-diyetisyen",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "mobil-diyetisyen",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "description": "AI destekli kişisel diyetisyen uygulaması. Beslenme planları, duygusal destek, aralıklı oruç takibi ve daha fazlası.",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourdomain.mobildiyetisyen",
+      "buildNumber": "1"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#0ea5e9"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.yourdomain.mobildiyetisyen",
+      "versionCode": 1,
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#000"
+        }
+      ],
+      [
+        "react-native-purchases",
+        {
+          "apiKey": {
+            "apple": "your_apple_api_key",
+            "google": "your_google_api_key"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

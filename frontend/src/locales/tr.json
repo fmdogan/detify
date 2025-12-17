@@ -1,0 +1,113 @@
+{
+  "common": {
+    "app_name": "Mobil Diyetisyen",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "continue": "Devam",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "loading": "Yükleniyor...",
+    "error": "Bir hata oluştu",
+    "success": "Başarılı!",
+    "kg": "kg",
+    "cm": "cm",
+    "years": "yaş",
+    "calories": "kalori",
+    "minutes": "dakika"
+  },
+  "tabs": {
+    "home": "Ana Sayfa",
+    "meals": "Beslenme",
+    "exercises": "Egzersiz",
+    "fasting": "Oruç",
+    "profile": "Profil"
+  },
+  "profile": {
+    "title": "Profilim",
+    "weight": "Kilonuz",
+    "height": "Boyunuz",
+    "age": "Yaşınız",
+    "target_weight": "Hedef Kilo",
+    "language": "Dil",
+    "create_profile": "Profil Oluştur",
+    "update_profile": "Profili Güncelle",
+    "bmi": "Vücut Kitle İndeksi",
+    "daily_water": "Günlük Su Hedefi"
+  },
+  "meals": {
+    "title": "Beslenme Planı",
+    "day": "Gün",
+    "breakfast": "Kahvaltı",
+    "lunch": "Öğle Yemeği",
+    "dinner": "Akşam Yemeği",
+    "snack": "Ara Öğün",
+    "ingredients": "Malzemeler",
+    "watch_recipe": "Tarif Videosunu İzle",
+    "week_plan": "7 Günlük Plan"
+  },
+  "exercises": {
+    "title": "Egzersiz Programı",
+    "categories": "Kategoriler",
+    "cardio": "Kardiyo",
+    "strength": "Kuvvet",
+    "flexibility": "Esneklik",
+    "hiit": "HIIT",
+    "duration": "Süre",
+    "calories_burned": "Yakılan Kalori",
+    "watch_video": "Egzersiz Videosunu İzle"
+  },
+  "fasting": {
+    "title": "Aralıklı Oruç",
+    "start_fasting": "Orucu Başlat",
+    "stop_fasting": "Orucu Bitir",
+    "elapsed_time": "Geçen Süre",
+    "fat_burning": "Yağ Yakımı Başladı!",
+    "hours": "saat",
+    "congratulations": "Tebrikler!",
+    "fat_burning_message": "3 saat geçti, vücudunuz yağ yakmaya başladı!",
+    "no_active_session": "Aktif oruç seansı yok",
+    "water_tracker": "Su Takibi"
+  },
+  "water": {
+    "title": "Su İçme Takibi",
+    "drink_water": "Su İç",
+    "glasses_today": "Bugün İçilen Bardak",
+    "daily_goal": "Günlük Hedef",
+    "ml": "ml",
+    "reminder": "Su içme zamanı! 💧",
+    "reminder_body": "Sağlığınız için düzenli su içmeyi unutmayın."
+  },
+  "meal_analysis": {
+    "title": "AI Yemek Analizi",
+    "take_photo": "Fotoğraf Çek",
+    "choose_photo": "Galeriden Seç",
+    "analyzing": "Analiz ediliyor...",
+    "diet_score": "Diyet Puanı",
+    "suggestions": "Öneriler",
+    "exercise_needed": "Gerekli Egzersiz",
+    "history": "Geçmiş Analizler"
+  },
+  "motivation": {
+    "title": "Motivasyon Galerisi",
+    "body_goals": "Hedef Vücut",
+    "inspire_yourself": "Kendine İlham Ver"
+  },
+  "subscription": {
+    "title": "Abonelik",
+    "active": "Aktif",
+    "price": "Fiyat",
+    "next_billing": "Sonraki Ödeme",
+    "features": "Özellikler",
+    "manage": "Aboneliği Yönet"
+  },
+  "home": {
+    "welcome": "Hoş Geldiniz",
+    "daily_summary": "Günlük Özet",
+    "water_progress": "Su İçme İlerlemesi",
+    "todays_meals": "Bugünün Öğünleri",
+    "quick_actions": "Hızlı İşlemler",
+    "analyze_meal": "Yemek Analizi",
+    "start_workout": "Egzersiz Başlat",
+    "view_motivation": "Motivasyon"
+  }
+}

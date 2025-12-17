@@ -1,0 +1,113 @@
+{
+  "common": {
+    "app_name": "Mobile Ernährungsberatung",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "continue": "Weiter",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "loading": "Lädt...",
+    "error": "Ein Fehler ist aufgetreten",
+    "success": "Erfolg!",
+    "kg": "kg",
+    "cm": "cm",
+    "years": "Jahre",
+    "calories": "Kalorien",
+    "minutes": "Minuten"
+  },
+  "tabs": {
+    "home": "Startseite",
+    "meals": "Mahlzeiten",
+    "exercises": "Übungen",
+    "fasting": "Fasten",
+    "profile": "Profil"
+  },
+  "profile": {
+    "title": "Mein Profil",
+    "weight": "Gewicht",
+    "height": "Größe",
+    "age": "Alter",
+    "target_weight": "Zielgewicht",
+    "language": "Sprache",
+    "create_profile": "Profil erstellen",
+    "update_profile": "Profil aktualisieren",
+    "bmi": "Body-Mass-Index",
+    "daily_water": "Tägliches Wasserziel"
+  },
+  "meals": {
+    "title": "Essensplan",
+    "day": "Tag",
+    "breakfast": "Frühstück",
+    "lunch": "Mittagessen",
+    "dinner": "Abendessen",
+    "snack": "Snack",
+    "ingredients": "Zutaten",
+    "watch_recipe": "Rezeptvideo ansehen",
+    "week_plan": "7-Tage-Plan"
+  },
+  "exercises": {
+    "title": "Trainingsprogramm",
+    "categories": "Kategorien",
+    "cardio": "Cardio",
+    "strength": "Kraft",
+    "flexibility": "Flexibilität",
+    "hiit": "HIIT",
+    "duration": "Dauer",
+    "calories_burned": "Verbrannte Kalorien",
+    "watch_video": "Übungsvideo ansehen"
+  },
+  "fasting": {
+    "title": "Intervallfasten",
+    "start_fasting": "Fasten starten",
+    "stop_fasting": "Fasten beenden",
+    "elapsed_time": "Verstrichene Zeit",
+    "fat_burning": "Fettverbrennung gestartet!",
+    "hours": "Stunden",
+    "congratulations": "Glückwunsch!",
+    "fat_burning_message": "3 Stunden vergangen, Ihr Körper verbrennt jetzt Fett!",
+    "no_active_session": "Keine aktive Fastensitzung",
+    "water_tracker": "Wasser-Tracker"
+  },
+  "water": {
+    "title": "Wasseraufnahme-Tracking",
+    "drink_water": "Wasser trinken",
+    "glasses_today": "Gläser heute",
+    "daily_goal": "Tägliches Ziel",
+    "ml": "ml",
+    "reminder": "Zeit, Wasser zu trinken! 💧",
+    "reminder_body": "Denken Sie daran, regelmäßig Wasser zu trinken."
+  },
+  "meal_analysis": {
+    "title": "KI-Mahlzeitenanalyse",
+    "take_photo": "Foto machen",
+    "choose_photo": "Aus Galerie wählen",
+    "analyzing": "Analysiere...",
+    "diet_score": "Diät-Bewertung",
+    "suggestions": "Vorschläge",
+    "exercise_needed": "Erforderliche Übung",
+    "history": "Analyseverlauf"
+  },
+  "motivation": {
+    "title": "Motivationsgalerie",
+    "body_goals": "Körperziele",
+    "inspire_yourself": "Inspirieren Sie sich"
+  },
+  "subscription": {
+    "title": "Abonnement",
+    "active": "Aktiv",
+    "price": "Preis",
+    "next_billing": "Nächste Abrechnung",
+    "features": "Funktionen",
+    "manage": "Abonnement verwalten"
+  },
+  "home": {
+    "welcome": "Willkommen",
+    "daily_summary": "Tägliche Zusammenfassung",
+    "water_progress": "Wasser-Fortschritt",
+    "todays_meals": "Heutige Mahlzeiten",
+    "quick_actions": "Schnellaktionen",
+    "analyze_meal": "Mahlzeit analysieren",
+    "start_workout": "Training starten",
+    "view_motivation": "Motivation"
+  }
+}
