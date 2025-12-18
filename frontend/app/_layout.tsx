@@ -15,21 +15,31 @@ export default function RootLayout() {
     return null;
   }
 
-  return (
-  <Stack screenOptions={{ headerShown: false }}>
-    {/* Main app - always mounted */}
-    <Stack.Screen name="(tabs)" />
+  // return (
+  //   <Stack screenOptions={{ headerShown: false }}>
+  //     {/* Main app - always mounted */}
+  //     <Stack.Screen name="(tabs)" />
 
-    {/* Onboarding presented as modal if not completed */}
-    {!profile && (
-      <Stack.Screen 
-        name="(onboarding)" 
-        options={{
-          presentation: 'modal',        // or 'fullScreenModal'
-          headerShown: false,
-        }}
-      />
-    )}
-  </Stack>
-);
+  //     {/* Onboarding presented as modal if not completed */}
+  //     {!profile && (
+  //       <Stack.Screen
+  //         name="(onboarding)"
+  //         options={{
+  //           presentation: 'modal',        // or 'fullScreenModal'
+  //           headerShown: false,
+  //         }}
+  //       />
+  //     )}
+  //   </Stack>
+  // );
+
+  return (
+    <Stack screenOptions={{ headerShown: false }}>
+      {!profile ? (
+        <Stack.Screen name="(onboarding)" />
+      ) : (
+        <Stack.Screen name="(tabs)" />
+      )}
+    </Stack>
+  );
 }

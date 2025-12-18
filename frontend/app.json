@@ -43,15 +43,6 @@
           "resizeMode": "contain",
           "backgroundColor": "#000"
         }
-      ],
-      [
-        "react-native-purchases",
-        {
-          "apiKey": {
-            "apple": "your_apple_api_key",
-            "google": "your_google_api_key"
-          }
-        }
       ]
     ],
     "experiments": {

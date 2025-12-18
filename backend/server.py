@@ -24,6 +24,9 @@ load_dotenv(ROOT_DIR / '.env')
 # client = AsyncIOMotorClient(mongo_url)
 # db = client[os.getenv('DB_NAME', 'dietitian_app')]
 
+# geçici tlsAllowInvalidCertificates kaldırılacak, gerçek çözüm bulunacak
+# https://www.mongodb.com/community/forums/t/ssl-handshake-failed-with-motor-and-mongodb-atlas/175150
+# kendi mongodb uri'si eklenecek
 uri = "mongodb+srv://fatihmd47_db_user:KDDCPQz0iq7Ll1mJ@cluster0.zvc3s2j.mongodb.net/?appName=Cluster0"
 client = MongoClient(uri, server_api=ServerApi('1'), tlsAllowInvalidCertificates=True)
 print("***** CLIENT= " + str(client.address))
